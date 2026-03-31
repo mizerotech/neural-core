@@ -1,0 +1,27 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.d
+
+# Binaries
+/neural
+
+# Build output
+/build/
+
+# Model and report outputs
+*.bin
+/evaluation_report_*.txt
+/narrative_report_*.txt
+/demo_summary_*.txt
+
+# Editor/OS files
+*.swp
+*.swo
+*~
+.DS_Store
